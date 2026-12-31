@@ -1,3 +1,5 @@
+[По-русски · Снеговик в тумане](RU.md) · [English discussion](https://github.com/benhurrr/snowman-animation/discussions/1) · [Обсуждение на русском](https://github.com/benhurrr/snowman-animation/discussions/2)
+
 # The Snowman Who Found Midnight
 
 [![Watch the full Pub Sound Edition](https://i.ytimg.com/vi/uE3uo2r8R3E/hqdefault.jpg)](https://youtu.be/uE3uo2r8R3E)
